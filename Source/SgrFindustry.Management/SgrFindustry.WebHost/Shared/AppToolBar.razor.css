@@ -1,0 +1,167 @@
+﻿/* TOPBAR */
+
+/* TOPBAR */
+.topbar {
+	position: sticky;
+	top: 0;
+	z-index: 1200;
+
+	height: 84px;
+	background: white;
+	border-bottom: 1px solid var(--border);
+	display: flex;
+	align-items: center;
+	justify-content: space-between;
+	padding: 0 28px;
+}
+
+/* MOBILE */
+@media (max-width: 900px) {
+
+	.sidebar {
+		position: fixed;
+		left: 0;
+		top: 0;
+		height: 100vh;
+		width: 280px;
+		min-width: 280px;
+		transform: translateX(-100%);
+		transition: transform .3s ease;
+		z-index: 1300;
+	}
+
+	.sidebar:not(.collapsed) {
+		transform: translateX(0);
+	}
+
+	.topbar {
+		position: sticky;
+		top: 0;
+		z-index: 1400;
+	}
+}
+
+.top-left {
+	display: flex;
+	align-items: center;
+	gap: 20px;
+}
+
+.menu-toggle {
+	width: 48px;
+	height: 48px;
+	border-radius: 14px;
+	border: none;
+	background: #f1f5f9;
+	cursor: pointer;
+	font-size: 18px;
+}
+
+.search-box {
+	width: 420px;
+	height: 52px;
+	background: #f8fafc;
+	border: 1px solid #edf2f7;
+	border-radius: 18px;
+	display: flex;
+	align-items: center;
+	padding: 0 18px;
+	gap: 14px;
+}
+
+	.search-box input {
+		border: none;
+		background: transparent;
+		width: 100%;
+		outline: none;
+		font-size: 15px;
+		color: #334155;
+	}
+
+	.search-box i {
+		color: #94a3b8;
+	}
+
+.top-right {
+	display: flex;
+	align-items: center;
+	gap: 14px;
+}
+
+.icon-btn {
+	width: 48px;
+	height: 48px;
+	border: none;
+	border-radius: 14px;
+	background: #f8fafc;
+	cursor: pointer;
+	position: relative;
+	transition: .2s;
+}
+
+	.icon-btn:hover {
+		background: #ecfeff;
+	}
+
+.badge {
+	position: absolute;
+	top: 8px;
+	right: 8px;
+	width: 10px;
+	height: 10px;
+	background: #ef4444;
+	border-radius: 50%;
+}
+
+.profile {
+	display: flex;
+	align-items: center;
+	gap: 14px;
+	margin-left: 10px;
+}
+
+.avatar {
+	width: 52px;
+	height: 52px;
+	border-radius: 18px;
+	background: linear-gradient(135deg,#00796B,#14b8a6);
+	display: flex;
+	align-items: center;
+	justify-content: center;
+	color: white;
+	font-weight: 800;
+	font-size: 18px;
+	box-shadow: 0 10px 25px rgba(0,121,107,.35);
+}
+
+.profile h4 {
+	font-size: 15px;
+}
+
+.profile span {
+	color: #94a3b8;
+	font-size: 13px;
+}
+
+@media(max-width:1100px) {
+	.search-box {
+		width: 260px;
+	}
+}
+@media(max-width:700px) {
+
+	.topbar {
+		padding: 0 16px;
+	}
+
+	.profile-info {
+		display: none;
+	}
+
+	.content {
+		padding: 18px;
+	}
+}
+.icon-btn ::deep .mud-svg-icon {
+	fill: #14b8a6;
+}

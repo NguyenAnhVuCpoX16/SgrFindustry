@@ -1,0 +1,39 @@
+﻿@inject LayoutStateService layout
+<div class="topbar">
+    <div class="top-left">
+        <button class="menu-toggle" @onclick="ToggleSidebar">
+            <MudIcon Icon="@Icon"/>
+        </button>
+    </div>
+    <div class="top-right">
+        <button class="icon-btn">
+           <MudIcon Icon="@Icons.Material.Filled.Home"/>
+        </button>
+        <button class="icon-btn">
+            <MudIcon Icon="@Icons.Material.Filled.Notifications" />
+        </button>
+        <div class="profile">
+            <div class="avatar">
+                AV
+            </div>
+            @if (layout.IsDesktop)
+            {
+                <div class="profile-info">
+                    <h4>Admin User</h4>
+                    <span>Super Admin</span>
+                </div>
+            }
+        </div>
+    </div>
+</div>
+@code{
+    @code {
+        [Parameter]
+        public EventCallback ToggleSidebar { get; set; }
+
+        [Parameter]
+        public bool Open{ get; set; }
+
+        private string Icon => Open ? Icons.Material.Filled.Close : Icons.Material.Filled.Menu;
+    }
+}

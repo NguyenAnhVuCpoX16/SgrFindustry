@@ -1,0 +1,129 @@
+﻿<aside class="sidebar @(IsOpen ? "" : "collapsed")">
+
+    <!-- BRAND -->
+
+    <div class="brand">
+
+        <div class="logo">
+            <MudIcon Icon="@Icons.Material.Filled.Domain" />
+        </div>
+
+        <div class="brand-text">
+            <h2>RIZZ ADMIN</h2>
+            <span>Enterprise Panel</span>
+        </div>
+
+    </div>
+
+    <!-- MAIN -->
+
+    <div class="menu-title">
+        MAIN
+    </div>
+
+    <div class="menu">
+        <MudNavLink Href="/" Class="active" data-title="Dashboard">
+            <MudIcon Icon="@Icons.Material.Filled.PieChart" />
+            <span>Dashboard</span>
+        </MudNavLink>
+
+        <MudNavLink Href="/a" data-title="Analytics">
+            <MudIcon Icon="@Icons.Material.Filled.ShowChart" />
+            <span>Analytics</span>
+        </MudNavLink>
+
+        <MudNavLink Href="/b" data-title="Ecommerce">
+            <MudIcon Icon="@Icons.Material.Filled.ShoppingCart" />
+            <span>Ecommerce</span>
+        </MudNavLink>
+
+        <MudNavLink Href="/c" data-title="Products">
+            <MudIcon Icon="@Icons.Material.Filled.Inventory2" />
+            <span>Products</span>
+        </MudNavLink>
+
+        <MudNavLink Href="/d" data-title="Customers">
+            <MudIcon Icon="@Icons.Material.Filled.Group" />
+            <span>Customers</span>
+        </MudNavLink>
+
+        <MudNavLink Href="/e" data-title="Orders">
+            <MudIcon Icon="@Icons.Material.Filled.LocalShipping" />
+            <span>Orders</span>
+        </MudNavLink>
+
+    </div>
+
+    <!-- APPS -->
+
+    <div class="menu-title">
+        APPS
+    </div>
+
+    <div class="menu">
+
+        <MudNavLink Href="/s" data-title="Calendar">
+            <MudIcon Icon="@Icons.Material.Filled.CalendarMonth" />
+            <span>Calendar</span>
+        </MudNavLink>
+
+        <MudNavLink Href="/x" data-title="Email">
+            <MudIcon Icon="@Icons.Material.Filled.Email" />
+            <span>Email</span>
+        </MudNavLink>
+
+        <MudNavLink Href="/q" data-title="Chat">
+            <MudIcon Icon="@Icons.Material.Filled.Chat" />
+            <span>Chat</span>
+        </MudNavLink>
+
+        <MudNavLink Href="/g" data-title="Tables">
+            <MudIcon Icon="@Icons.Material.Filled.TableChart" />
+            <span>Tables</span>
+        </MudNavLink>
+
+        <MudNavLink Href="/r" data-title="Kanban">
+            <MudIcon Icon="@Icons.Material.Filled.Layers" />
+            <span>Kanban</span>
+        </MudNavLink>
+
+        <MudNavLink Href="/t" data-title="Invoices">
+            <MudIcon Icon="@Icons.Material.Filled.ReceiptLong" />
+            <span>Invoices</span>
+        </MudNavLink>
+
+    </div>
+
+    <!-- SYSTEM -->
+
+    <div class="menu-title">
+        SYSTEM
+    </div>
+
+    <div class="menu">
+
+        <MudNavLink Href="/y" data-title="Settings">
+            <MudIcon Icon="@Icons.Material.Filled.Settings" />
+            <span>Settings</span>
+        </MudNavLink>
+
+        <MudNavLink Href="/u" data-title="Security">
+            <MudIcon Icon="@Icons.Material.Filled.Security" />
+            <span>Security</span>
+        </MudNavLink>
+
+        <MudNavLink Href="/k" data-title="Logout">
+            <MudIcon Icon="@Icons.Material.Filled.Logout" />
+            <span>Logout</span>
+        </MudNavLink>
+
+    </div>
+
+</aside>
+
+@code {
+
+    [Parameter]
+    public bool IsOpen { get; set; }
+
+}
