@@ -1,4 +1,5 @@
 using MudBlazor.Services;
+using SgrFindustry.Base;
 using SgrFindustry.WebHost;
 
 var builder = WebApplication.CreateBuilder(args);
@@ -19,6 +20,8 @@ if (!app.Environment.IsDevelopment())
     // The default HSTS value is 30 days. You may want to change this for production scenarios, see https://aka.ms/aspnetcore-hsts.
     app.UseHsts();
 }
+
+AssemblyUtils.Initialize();
 
 app.UseHttpsRedirection();
 

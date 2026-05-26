@@ -10,4 +10,9 @@
     <PackageReference Include="MudBlazor" Version="9.4.0" />
   </ItemGroup>
 
+  <ItemGroup>
+    <ProjectReference Include="..\SgrFindustry.Base\SgrFindustry.Base.csproj" />
+    <ProjectReference Include="..\SgrFindustry.UI\SgrFindustry.UI.csproj" />
+  </ItemGroup>
+
 </Project>

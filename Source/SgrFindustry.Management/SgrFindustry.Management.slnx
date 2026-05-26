@@ -1,3 +1,9 @@
 <Solution>
+  <Folder Name="/Base/">
+    <Project Path="SgrFindustry.Base/SgrFindustry.Base.csproj" Id="ba860f07-600c-4e51-851d-2a0644afe96f" />
+  </Folder>
+  <Folder Name="/UI/">
+    <Project Path="SgrFindustry.UI/SgrFindustry.UI.csproj" Id="3b32cb9f-d477-4c20-a5fd-a0d0a41a9a5c" />
+  </Folder>
   <Project Path="SgrFindustry.WebHost/SgrFindustry.WebHost.csproj" />
 </Solution>
